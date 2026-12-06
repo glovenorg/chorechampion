@@ -1,0 +1,13 @@
+mapping:
+  - data_type: "Name"
+    collected: false
+    note: "We only store nicknames locally."
+  - data_type: "Email"
+    collected: false
+    note: "No parent or child email in v1."
+  - data_type: "Photos"
+    collected: false
+    note: "Local avatars only, no upload."
+
+safety_section_csv_preview:
+  - "No personal data collected. All family data resides on the device."

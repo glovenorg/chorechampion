@@ -1,0 +1,33 @@
+app_identity:
+  app_name: Chore Champion
+  package_name: org.gloven.chorechampion
+  developer_display_name: Good kids
+  support_email: boulanouarmaache@gmail.com
+  privacy_policy_url: https://gloven.org/privacy/chorechampion (placeholder)
+
+target_audience:
+  primary_age_group: "Children & Parents"
+  includes_children: true
+  family_friendly: true
+
+category: Parenting
+
+data_practices:
+  collection:
+    - data_type: "Child Nickname"
+      purpose: "App Functionality only"
+      collected: true
+      storage: "Local device only"
+      shared: false
+    - data_type: "Chore History"
+      purpose: "App Functionality"
+      collected: true
+      storage: "Local"
+      shared: false
+  sharing:
+    - none: true
+  
+families_policy:
+  ads: false
+  purchases: false
+  content: "Strictly for families. No collecting PI from kids."
